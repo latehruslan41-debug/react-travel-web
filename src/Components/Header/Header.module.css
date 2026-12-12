@@ -1,0 +1,20 @@
+.header_wrapper {
+    background-color: rgb(228, 255, 249);
+
+    position: relative;
+    z-index: -1;
+}
+
+.header_wrapper::after {
+    position: absolute;
+    top: 0;
+    left: 0;
+
+    content: '';
+
+    height: 100%;
+    width: 100%;
+
+    background-image: url(./../../assets/h3-slider-map.png);
+    z-index: -1;
+}

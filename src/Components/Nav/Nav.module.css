@@ -92,3 +92,9 @@
         color: var(--secondery-color);
     }
 }
+
+@media screen and (max-width: 500px) {
+    .nav_btns button{
+        display: none;
+    }
+}
